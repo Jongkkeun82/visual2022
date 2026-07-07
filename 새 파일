@@ -5,7 +5,7 @@
 
 using namespace std;
 
-// ÇĞ»ı Å¬·¡½º
+// í•™ìƒ í´ë˜ìŠ¤
 class Student
 {
 private:
@@ -30,7 +30,7 @@ public:
     }
 };
 
-// Æò±Õ °è»ê ÇÔ¼ö
+// í‰ê·  ê³„ì‚° í•¨ìˆ˜0000
 double calculateAverage(const vector<Student>& students)
 {
     int sum = 0;
@@ -43,7 +43,7 @@ double calculateAverage(const vector<Student>& students)
     return static_cast<double>(sum) / students.size();
 }
 
-// ÃÖ°í Á¡¼ö ÇĞ»ı Ã£±â
+// ìµœê³  ì ìˆ˜ í•™ìƒ ì°¾ê¸°
 Student findTopStudent(const vector<Student>& students)
 {
     Student top = students[0];
@@ -59,7 +59,7 @@ Student findTopStudent(const vector<Student>& students)
     return top;
 }
 
-// ÃÖÀú Á¡¼ö ÇĞ»ı Ã£±â
+// ìµœì € ì ìˆ˜ í•™ìƒ ì°¾ê¸°
 Student findLowestStudent(const vector<Student>& students)
 {
     Student lowest = students[0];
@@ -81,7 +81,7 @@ int main()
 
     int count;
 
-    cout << "ÇĞ»ı ¼ö¸¦ ÀÔ·ÂÇÏ¼¼¿ä : ";
+    cout << "í•™ìƒ ìˆ˜ë¥¼ ì…ë ¥í•˜ì„¸ìš” : ";
     cin >> count;
 
     for (int i = 0; i < count; i++)
@@ -89,26 +89,26 @@ int main()
         string name;
         int score;
 
-        cout << "\n[" << i + 1 << "¹øÂ° ÇĞ»ı]" << endl;
+        cout << "\n[" << i + 1 << "ë²ˆì§¸ í•™ìƒ]" << endl;
 
-        cout << "ÀÌ¸§ : ";
+        cout << "ì´ë¦„ : ";
         cin >> name;
 
-        cout << "Á¡¼ö : ";
+        cout << "ì ìˆ˜ : ";
         cin >> score;
 
         students.push_back(Student(name, score));
     }
 
     cout << "\n==============================" << endl;
-    cout << "ÇĞ»ı ¸ñ·Ï" << endl;
+    cout << "í•™ìƒ ëª©ë¡" << endl;
     cout << "==============================" << endl;
 
     for (const Student& student : students)
     {
         cout << left
              << setw(10) << student.getName()
-             << "Á¡¼ö : "
+             << "ì ìˆ˜ : "
              << student.getScore()
              << endl;
     }
@@ -121,15 +121,15 @@ int main()
     cout << "\n==============================" << endl;
     cout << fixed << setprecision(2);
 
-    cout << "Æò±Õ Á¡¼ö : " << average << endl;
+    cout << "í‰ê·  ì ìˆ˜ : " << average << endl;
 
-    cout << "ÃÖ°í Á¡¼ö : "
+    cout << "ìµœê³  ì ìˆ˜ : "
          << top.getName()
          << " ("
          << top.getScore()
          << ")" << endl;
 
-    cout << "ÃÖÀú Á¡¼ö : "
+    cout << "ìµœì € ì ìˆ˜ : "
          << lowest.getName()
          << " ("
          << lowest.getScore()
